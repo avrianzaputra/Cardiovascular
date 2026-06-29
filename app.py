@@ -1,6 +1,6 @@
 # app.py — Aplikasi Web Segmentasi Risiko Kardiovaskular
 # Kelompok: Teknik Informatika — Universitas 17 Agustus 1945 Surabaya
-# Mata Kuliah: Pemelajaran Mesin 2024
+# Mata Kuliah: Pemelajaran Mesin 2025-2026
 #
 # Cara menjalankan:
 #   pip install streamlit scikit-learn pandas numpy
