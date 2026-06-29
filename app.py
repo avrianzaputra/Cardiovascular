@@ -142,7 +142,7 @@ with st.sidebar:
     st.markdown("**Dikembangkan oleh:**")
     st.caption("Program Studi Teknik Informatika")
     st.caption("Universitas 17 Agustus 1945 Surabaya")
-    st.caption("Mata Kuliah: Pemelajaran Mesin — 2024")
+    st.caption("Mata Kuliah: Pemelajaran Mesin — 2025-2026")
 
 
 # ── Cek ketersediaan model ────────────────────────────────────────────────────
